@@ -1,0 +1,20 @@
+{
+  "name": "overpy",
+  "package": "overpy",
+  "version": "1.0.0",
+  "title": "مكتبة overpy — مكتبة overpy للغة APL للغة APL",
+  "description": "مكتبة overpy للغة APL. كلمات عربية للغة APL تلف حزمة overpy.",
+  "entry": "overpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "overpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "overpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-overpy"
+}
