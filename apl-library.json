@@ -3,7 +3,7 @@
  "package": "overpy",
  "version": "1.0.0",
  "title": "مكتبة overpy للغة APL",
- "description": "مكتبة overpy للغة APL. كلمات عربية للغة APL تلف حزمة overpy.",
+ "description": "استعلام بيانات خرائط الشوارع بأسماء عربية: العناصر والمساحات والأخطاء.",
  "entry": "overpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
